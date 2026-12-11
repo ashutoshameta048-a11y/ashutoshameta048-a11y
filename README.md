@@ -88,7 +88,7 @@ To become a skilled AI/ML engineer.
 </details>
 
 ## 📂 My work
-
+see in my pinned commits
 
 ---
 
