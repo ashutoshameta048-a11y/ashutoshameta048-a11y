@@ -89,9 +89,6 @@ To become a skilled AI/ML engineer.
 
 ## 📂 My work
 
-| Project | Built with |
-|---|---|
-| [Shop](https://github.com/ashutoshameta048-a11y/Shop) | HTML |
 
 ---
 
